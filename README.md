@@ -9,7 +9,6 @@
 <a href="https://doyoungkim-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/doyoung-kim-2823b53aa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://velog.io/@kdy9883/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>
-<a href="https://syde.kr/showcase/%EA%B4%91%ED%81%B4%EC%8A%A4%ED%83%91"><img src="https://img.shields.io/badge/SYDE-111827?style=for-the-badge&logoColor=white"/></a>
 <a href="mailto:from.dozero@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
@@ -46,19 +45,14 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/veggieverse-light.svg"/>
   <img src="assets/cards/veggieverse-dark.svg" width="49%" alt="VeggieVerse — Slunch Factory"/>
 </picture></a>
-<a href="https://gcstop.co.kr"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/gcstop-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/gcstop-light.svg"/>
-  <img src="assets/cards/gcstop-dark.svg" width="49%" alt="광클스탑"/>
-</picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/CartrAIder"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cartraider-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/cartraider-light.svg"/>
   <img src="assets/cards/cartraider-dark.svg" width="49%" alt="CartrAIder"/>
 </picture></a>
+</p>
+
+<p align="center">
 <a href="https://www.unibloom.cloud"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/unibloom-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/unibloom-light.svg"/>
